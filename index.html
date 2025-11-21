@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario Animado</title>
+
+  <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+  <div class="contenedor">
+    <h1>Resumen</h1>
+    <p>Carrito de compras</p>
+    <br>
+
+    <form>
+
+      <div class="group">
+        <label for="nombre">Nombre *</label>
+        <input type="text" id="nombre" placeholder="Escribe tu nombre" required>
+      </div>
+
+      <div class="group">
+        <label for="apellido">Apellido *</label>
+        <input type="text" id="apellido" placeholder="Escribe tu apellido" required>
+      </div>
+
+      <div class="group">
+        <label for="email">Email *</label>
+        <input type="email" id="email" placeholder="Escribe tu email" required>
+      </div>
+
+      <div class="group">
+        <label for="pass">Contraseña *</label>
+        <input type="password" id="pass" placeholder="Escribe tu contraseña" required>
+      </div>
+
+      <label>Forma de pago</label>
+      <div class="opciones">
+        <label class="opcion"><input type="radio" name="pago">Efectivo</label>
+        <label class="opcion"><input type="radio" name="pago">Tarjeta</label>
+        <label class="opcion"><input type="radio" name="pago">Transferencia</label>
+      </div>
+
+      <label>Extras</label>
+      <div class="opciones">
+        <label class="opcion"><input type="checkbox">Bolsa reciclable</label>
+        <label class="opcion"><input type="checkbox">Papel de regalo</label>
+        <label class="opcion"><input type="checkbox">Tarjeta de cambio</label>
+      </div>
+
+      <div class="group">
+        <label for="sucursal">Sucursal</label>
+        <select id="sucursal">
+          <option disabled selected>Selecciona una sucursal</option>
+          <option>Belgrano</option>
+          <option>Lanús</option>
+          <option>Microcentro</option>
+          <option>Quilmes</option>
+        </select>
+      </div>
+
+      <div class="group">
+        <label for="indicaciones">Indicaciones de entrega</label>
+        <textarea id="indicaciones" rows="3" placeholder="Ej: El timbre no anda"></textarea>
+      </div>
+      <br>
+      <button type="submit">Realizar compra</button>
+      <button type="reset" class="reset">Borrar</button>
+
+    </form>
+    <br>
+    <hr>
+    <br>
+    <table id="table">
+      <caption>Resumen de la bought bro</caption>
+
+      <thead>
+        <tr>
+          <th>Producto</th>
+          <th>Cantidad</th>
+          <th>Precio Unitario</th>
+          <th>Subtotal</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>Remera Oversize Negra</td>
+          <td>1</td>
+          <td>$4.500</td>
+          <td>$4.500</td>
+        </tr>
+
+        <tr>
+          <td>Jogger Beige</td>
+          <td>2</td>
+          <td>$6.200</td>
+          <td>$12.400</td>
+        </tr>
+
+        <tr>
+          <td>Gorra Urban Style</td>
+          <td>1</td>
+          <td>$3.800</td>
+          <td>$3.800</td>
+        </tr>
+
+        <tr>
+          <td>Zapatillas Running Pro</td>
+          <td>1</td>
+          <td>$18.900</td>
+          <td>$18.900</td>
+        </tr>
+
+        <tr>
+          <td>Bolsa reciclable</td>
+          <td>1</td>
+          <td>$300</td>
+          <td>$300</td>
+        </tr>
+
+        <tr>
+          <th colspan="3" style="text-align:right;">TOTAL</th>
+          <th>$39.900</th>
+        </tr>
+      </tbody>
+    </table>
+    <br>
+    <br>
+    <hr>
+    <br>
+    <br>
+
+    <section id="login">
+      <a href="">
+        <img src="logo-aulas-universidad-ort-color.svg" alt="Logo ORT" id="logo">
+      </a>
+      <form action="" method="post">
+        <label for="estudiante" id="cositas">Usuario:</label>
+        <input type="text" name="estudiante" id="estudiante" placeholder="Usuario" id="cosa">
+
+        <label for="pass">Contraseña:</label>
+        <input type="password" name="pass" id="pass" placeholder="Contraseña">
+        <button type="submit" id="submit">Ingresar</button>
+      </form>
+
+    </section>
+  </div>
+</body>
+
+
+</html>
